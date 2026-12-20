@@ -16,8 +16,8 @@ import (
 )
 
 const (
-	EnvAPIKey = "O11Y-API-KEY"
-	ContentType  = "Content-Type"
+	EnvAPIKey   = "O11Y-API-KEY"
+	ContentType = "Content-Type"
 )
 
 type Client struct {

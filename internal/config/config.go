@@ -15,8 +15,8 @@ type Config struct {
 }
 
 const (
-	EnvURL     = "SIGNOZ_URL"
-	EnvAPIKey  = "SIGNOZ_API_KEY"
+	EnvURL        = "SIGNOZ_URL"
+	EnvAPIKey     = "SIGNOZ_API_KEY"
 	LogLevel      = "LOG_LEVEL"
 	TransportMode = "TRANSPORT_MODE"
 	MCPPort       = "MCP_SERVER_PORT"

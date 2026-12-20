@@ -23,7 +23,7 @@ import (
 type Handler struct {
 	client      *o11yclient.Client
 	logger      *zap.Logger
-	o11yURL   string
+	o11yURL     string
 	clientCache map[string]*o11yclient.Client
 	cacheMutex  sync.RWMutex
 }
@@ -32,7 +32,7 @@ func NewHandler(log *zap.Logger, client *o11yclient.Client, o11yURL string) *Han
 	return &Handler{
 		client:      client,
 		logger:      log,
-		o11yURL:   o11yURL,
+		o11yURL:     o11yURL,
 		clientCache: make(map[string]*o11yclient.Client),
 	}
 }
